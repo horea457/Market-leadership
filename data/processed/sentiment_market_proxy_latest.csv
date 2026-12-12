@@ -1,2 +1,2 @@
 as_of,proxy_score,proxy_stage,vix_warmth,hy_oas_warmth,spy_trend_warmth,spy_momentum_warmth,manual_overlay_available,warning
-2026-12-04,21.68163556262202,PESSIMISM,44.53064391000776,9.287531806615775,20.39840637450199,12.50996015936255,False,Market-implied proxy only; do not treat as Ken Fisher's exact sentiment-stage model.
+2026-12-11,8.51723573532086,PESSIMISM,11.093871217998455,2.417302798982192,12.50996015936255,8.047808764940239,False,Market-implied proxy only; do not treat as Ken Fisher's exact sentiment-stage model.
