@@ -8,15 +8,15 @@ date,metric_code,metric,group,value,unit,source_series
 1947-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,33.2,% annualized,H8B1020NCBCMG
 1947-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,111.8,% annualized,H8B1020NCBCMG
 1947-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.3,% annualized,H8B1020NCBCMG
-1947-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.3,% annualized,H8B1020NCBCMG
-1947-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.0,% annualized,H8B1020NCBCMG
+1947-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.0,% annualized,H8B1020NCBCMG
+1947-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.3,% annualized,H8B1020NCBCMG
 1947-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,56781.0,$mn SAAR,BCNSDODNS
 1947-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-2.3,% annualized,H8B1020NCBCMG
-1947-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.3,% annualized,H8B1020NCBCMG
-1948-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.6,% annualized,H8B1020NCBCMG
+1947-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.0,% annualized,H8B1020NCBCMG
+1948-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.9,% annualized,H8B1020NCBCMG
 1948-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,20.1,% annualized,H8B1020NCBCMG
-1948-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,26.4,% annualized,H8B1020NCBCMG
-1948-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,21.5,% annualized,H8B1020NCBCMG
+1948-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,24.2,% annualized,H8B1020NCBCMG
+1948-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,23.7,% annualized,H8B1020NCBCMG
 1948-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,21.2,% annualized,H8B1020NCBCMG
 1948-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,18.7,% annualized,H8B1020NCBCMG
 1948-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.2,% annualized,H8B1020NCBCMG
@@ -45,35 +45,35 @@ date,metric_code,metric,group,value,unit,source_series
 1950-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,18.5,% annualized,H8B1020NCBCMG
 1950-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.4,% annualized,H8B1020NCBCMG
 1950-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.2,% annualized,H8B1020NCBCMG
-1950-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,21.3,% annualized,H8B1020NCBCMG
-1950-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,20.9,% annualized,H8B1020NCBCMG
+1950-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,19.5,% annualized,H8B1020NCBCMG
+1950-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,22.7,% annualized,H8B1020NCBCMG
 1950-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,20.6,% annualized,H8B1020NCBCMG
-1950-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,18.5,% annualized,H8B1020NCBCMG
+1950-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.9,% annualized,H8B1020NCBCMG
 1950-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,70439.0,$mn SAAR,BCNSDODNS
 1950-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.6,% annualized,H8B1020NCBCMG
 1950-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.4,% annualized,H8B1020NCBCMG
-1951-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.2,% annualized,H8B1020NCBCMG
+1951-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,17.8,% annualized,H8B1020NCBCMG
 1951-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,17.5,% annualized,H8B1020NCBCMG
 1951-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.7,% annualized,H8B1020NCBCMG
 1951-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.5,% annualized,H8B1020NCBCMG
-1951-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.3,% annualized,H8B1020NCBCMG
-1951-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.6,% annualized,H8B1020NCBCMG
+1951-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.8,% annualized,H8B1020NCBCMG
+1951-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.1,% annualized,H8B1020NCBCMG
 1951-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.5,% annualized,H8B1020NCBCMG
-1951-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.9,% annualized,H8B1020NCBCMG
+1951-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.4,% annualized,H8B1020NCBCMG
 1951-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.9,% annualized,H8B1020NCBCMG
-1951-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.4,% annualized,H8B1020NCBCMG
+1951-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.9,% annualized,H8B1020NCBCMG
 1951-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,78867.0,$mn SAAR,BCNSDODNS
 1951-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.8,% annualized,H8B1020NCBCMG
 1951-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.5,% annualized,H8B1020NCBCMG
-1952-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-14.5,% annualized,H8B1020NCBCMG
+1952-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-16.0,% annualized,H8B1020NCBCMG
 1952-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,79982.0,$mn SAAR,BCNSDODNS
-1952-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.2,% annualized,H8B1020NCBCMG
-1952-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.5,% annualized,H8B1020NCBCMG
-1952-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,34.5,% annualized,H8B1020NCBCMG
+1952-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.7,% annualized,H8B1020NCBCMG
+1952-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.1,% annualized,H8B1020NCBCMG
+1952-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,36.0,% annualized,H8B1020NCBCMG
 1952-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,81411.0,$mn SAAR,BCNSDODNS
 1952-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,30.7,% annualized,H8B1020NCBCMG
-1952-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,21.8,% annualized,H8B1020NCBCMG
-1952-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.0,% annualized,H8B1020NCBCMG
+1952-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,20.4,% annualized,H8B1020NCBCMG
+1952-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.4,% annualized,H8B1020NCBCMG
 1952-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,83192.0,$mn SAAR,BCNSDODNS
 1952-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-10.6,% annualized,H8B1020NCBCMG
 1952-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-18.8,% annualized,H8B1020NCBCMG
@@ -81,17 +81,17 @@ date,metric_code,metric,group,value,unit,source_series
 1952-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,85098.0,$mn SAAR,BCNSDODNS
 1952-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.2,% annualized,H8B1020NCBCMG
 1952-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.7,% annualized,H8B1020NCBCMG
-1953-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-5.4,% annualized,H8B1020NCBCMG
+1953-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-6.7,% annualized,H8B1020NCBCMG
 1953-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,86711.0,$mn SAAR,BCNSDODNS
-1953-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-4.0,% annualized,H8B1020NCBCMG
-1953-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.9,% annualized,H8B1020NCBCMG
-1953-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.7,% annualized,H8B1020NCBCMG
+1953-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-2.7,% annualized,H8B1020NCBCMG
+1953-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.5,% annualized,H8B1020NCBCMG
+1953-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.0,% annualized,H8B1020NCBCMG
 1953-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,87961.0,$mn SAAR,BCNSDODNS
-1953-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.6,% annualized,H8B1020NCBCMG
-1953-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.2,% annualized,H8B1020NCBCMG
-1953-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.5,% annualized,H8B1020NCBCMG
+1953-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.3,% annualized,H8B1020NCBCMG
+1953-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.5,% annualized,H8B1020NCBCMG
+1953-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.2,% annualized,H8B1020NCBCMG
 1953-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,89017.0,$mn SAAR,BCNSDODNS
-1953-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-7.8,% annualized,H8B1020NCBCMG
+1953-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-6.5,% annualized,H8B1020NCBCMG
 1953-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-11.7,% annualized,H8B1020NCBCMG
 1953-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-15.8,% annualized,H8B1020NCBCMG
 1953-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,89253.0,$mn SAAR,BCNSDODNS
@@ -99,19 +99,19 @@ date,metric_code,metric,group,value,unit,source_series
 1953-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.1,% annualized,H8B1020NCBCMG
 1954-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-15.9,% annualized,H8B1020NCBCMG
 1954-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,90352.0,$mn SAAR,BCNSDODNS
-1954-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-10.8,% annualized,H8B1020NCBCMG
-1954-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,19.0,% annualized,H8B1020NCBCMG
+1954-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-12.1,% annualized,H8B1020NCBCMG
+1954-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,20.4,% annualized,H8B1020NCBCMG
 1954-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.7,% annualized,H8B1020NCBCMG
 1954-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,90725.0,$mn SAAR,BCNSDODNS
 1954-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.0,% annualized,H8B1020NCBCMG
-1954-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,25.1,% annualized,H8B1020NCBCMG
-1954-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-6.5,% annualized,H8B1020NCBCMG
+1954-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,23.7,% annualized,H8B1020NCBCMG
+1954-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-5.2,% annualized,H8B1020NCBCMG
 1954-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,91872.0,$mn SAAR,BCNSDODNS
 1954-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.0,% annualized,H8B1020NCBCMG
 1954-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,20.8,% annualized,H8B1020NCBCMG
-1954-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.5,% annualized,H8B1020NCBCMG
+1954-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.2,% annualized,H8B1020NCBCMG
 1954-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,92843.0,$mn SAAR,BCNSDODNS
-1954-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.3,% annualized,H8B1020NCBCMG
+1954-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.6,% annualized,H8B1020NCBCMG
 1954-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,30.2,% annualized,H8B1020NCBCMG
 1955-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,17.2,% annualized,H8B1020NCBCMG
 1955-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,93896.0,$mn SAAR,BCNSDODNS
@@ -128,11 +128,11 @@ date,metric_code,metric,group,value,unit,source_series
 1955-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.6,% annualized,H8B1020NCBCMG
 1955-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,101216.0,$mn SAAR,BCNSDODNS
 1955-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,22.0,% annualized,H8B1020NCBCMG
-1955-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,30.2,% annualized,H8B1020NCBCMG
+1955-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,29.1,% annualized,H8B1020NCBCMG
 1956-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.4,% annualized,H8B1020NCBCMG
 1956-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,103791.0,$mn SAAR,BCNSDODNS
 1956-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.1,% annualized,H8B1020NCBCMG
-1956-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.6,% annualized,H8B1020NCBCMG
+1956-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.7,% annualized,H8B1020NCBCMG
 1956-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.3,% annualized,H8B1020NCBCMG
 1956-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,106472.0,$mn SAAR,BCNSDODNS
 1956-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.2,% annualized,H8B1020NCBCMG
@@ -140,31 +140,31 @@ date,metric_code,metric,group,value,unit,source_series
 1956-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-3.0,% annualized,H8B1020NCBCMG
 1956-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,108575.0,$mn SAAR,BCNSDODNS
 1956-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-15.0,% annualized,H8B1020NCBCMG
-1956-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.0,% annualized,H8B1020NCBCMG
-1956-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.1,% annualized,H8B1020NCBCMG
+1956-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.0,% annualized,H8B1020NCBCMG
+1956-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.1,% annualized,H8B1020NCBCMG
 1956-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,110961.0,$mn SAAR,BCNSDODNS
 1956-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.0,% annualized,H8B1020NCBCMG
-1956-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.1,% annualized,H8B1020NCBCMG
+1956-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.1,% annualized,H8B1020NCBCMG
 1957-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-6.0,% annualized,H8B1020NCBCMG
 1957-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,113756.0,$mn SAAR,BCNSDODNS
-1957-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-7.0,% annualized,H8B1020NCBCMG
-1957-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.0,% annualized,H8B1020NCBCMG
+1957-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-6.0,% annualized,H8B1020NCBCMG
+1957-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.0,% annualized,H8B1020NCBCMG
 1957-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.0,% annualized,H8B1020NCBCMG
 1957-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,116774.0,$mn SAAR,BCNSDODNS
-1957-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.9,% annualized,H8B1020NCBCMG
+1957-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.9,% annualized,H8B1020NCBCMG
 1957-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.8,% annualized,H8B1020NCBCMG
 1957-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-2.9,% annualized,H8B1020NCBCMG
 1957-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,118734.0,$mn SAAR,BCNSDODNS
-1957-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-1.0,% annualized,H8B1020NCBCMG
+1957-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-2.0,% annualized,H8B1020NCBCMG
 1957-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.0,% annualized,H8B1020NCBCMG
 1957-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.9,% annualized,H8B1020NCBCMG
 1957-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,120633.0,$mn SAAR,BCNSDODNS
-1957-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-1.9,% annualized,H8B1020NCBCMG
+1957-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-1.0,% annualized,H8B1020NCBCMG
 1957-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-6.8,% annualized,H8B1020NCBCMG
 1958-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-39.2,% annualized,H8B1020NCBCMG
 1958-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,122620.0,$mn SAAR,BCNSDODNS
-1958-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.1,% annualized,H8B1020NCBCMG
-1958-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.0,% annualized,H8B1020NCBCMG
+1958-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.1,% annualized,H8B1020NCBCMG
+1958-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.0,% annualized,H8B1020NCBCMG
 1958-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.0,% annualized,H8B1020NCBCMG
 1958-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,123714.0,$mn SAAR,BCNSDODNS
 1958-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.0,% annualized,H8B1020NCBCMG
@@ -180,8 +180,8 @@ date,metric_code,metric,group,value,unit,source_series
 1959-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.4,% annualized,H8B1020NCBCMG
 1959-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,129231.0,$mn SAAR,BCNSDODNS
 1959-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.8,% annualized,H8B1020NCBCMG
-1959-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.7,% annualized,H8B1020NCBCMG
-1959-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.9,% annualized,H8B1020NCBCMG
+1959-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.7,% annualized,H8B1020NCBCMG
+1959-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.0,% annualized,H8B1020NCBCMG
 1959-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,132392.0,$mn SAAR,BCNSDODNS
 1959-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.7,% annualized,H8B1020NCBCMG
 1959-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,19.2,% annualized,H8B1020NCBCMG
@@ -203,8 +203,8 @@ date,metric_code,metric,group,value,unit,source_series
 1960-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.8,% annualized,H8B1020NCBCMG
 1960-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.1,% annualized,H8B1020NCBCMG
 1960-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,143167.0,$mn SAAR,BCNSDODNS
-1960-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.8,% annualized,H8B1020NCBCMG
-1960-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.1,% annualized,H8B1020NCBCMG
+1960-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.6,% annualized,H8B1020NCBCMG
+1960-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.3,% annualized,H8B1020NCBCMG
 1960-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.8,% annualized,H8B1020NCBCMG
 1960-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,145595.0,$mn SAAR,BCNSDODNS
 1960-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-1.6,% annualized,H8B1020NCBCMG
@@ -231,8 +231,8 @@ date,metric_code,metric,group,value,unit,source_series
 1962-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.6,% annualized,H8B1020NCBCMG
 1962-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.0,% annualized,H8B1020NCBCMG
 1962-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,157694.0,$mn SAAR,BCNSDODNS
-1962-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.9,% annualized,H8B1020NCBCMG
-1962-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.3,% annualized,H8B1020NCBCMG
+1962-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.6,% annualized,H8B1020NCBCMG
+1962-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.5,% annualized,H8B1020NCBCMG
 1962-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.5,% annualized,H8B1020NCBCMG
 1962-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,160115.0,$mn SAAR,BCNSDODNS
 1962-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.4,% annualized,H8B1020NCBCMG
@@ -260,8 +260,8 @@ date,metric_code,metric,group,value,unit,source_series
 1964-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.4,% annualized,H8B1020NCBCMG
 1964-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,176590.0,$mn SAAR,BCNSDODNS
 1964-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.4,% annualized,H8B1020NCBCMG
-1964-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.2,% annualized,H8B1020NCBCMG
-1964-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.0,% annualized,H8B1020NCBCMG
+1964-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.8,% annualized,H8B1020NCBCMG
+1964-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.4,% annualized,H8B1020NCBCMG
 1964-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,179981.0,$mn SAAR,BCNSDODNS
 1964-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.1,% annualized,H8B1020NCBCMG
 1964-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.5,% annualized,H8B1020NCBCMG
@@ -271,8 +271,8 @@ date,metric_code,metric,group,value,unit,source_series
 1964-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.7,% annualized,H8B1020NCBCMG
 1964-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.7,% annualized,H8B1020NCBCMG
 1964-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,187929.0,$mn SAAR,BCNSDODNS
-1964-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.1,% annualized,H8B1020NCBCMG
-1964-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,18.3,% annualized,H8B1020NCBCMG
+1964-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.6,% annualized,H8B1020NCBCMG
+1964-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,17.7,% annualized,H8B1020NCBCMG
 1965-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.3,% annualized,H8B1020NCBCMG
 1965-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,193189.0,$mn SAAR,BCNSDODNS
 1965-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.7,% annualized,H8B1020NCBCMG
@@ -280,8 +280,8 @@ date,metric_code,metric,group,value,unit,source_series
 1965-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,19.0,% annualized,H8B1020NCBCMG
 1965-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,197976.0,$mn SAAR,BCNSDODNS
 1965-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.1,% annualized,H8B1020NCBCMG
-1965-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.9,% annualized,H8B1020NCBCMG
-1965-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.6,% annualized,H8B1020NCBCMG
+1965-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.5,% annualized,H8B1020NCBCMG
+1965-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.1,% annualized,H8B1020NCBCMG
 1965-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,202871.0,$mn SAAR,BCNSDODNS
 1965-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.0,% annualized,H8B1020NCBCMG
 1965-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,18.0,% annualized,H8B1020NCBCMG
@@ -380,8 +380,8 @@ date,metric_code,metric,group,value,unit,source_series
 1971-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.7,% annualized,H8B1020NCBCMG
 1971-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,389653.0,$mn SAAR,BCNSDODNS
 1971-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.9,% annualized,H8B1020NCBCMG
-1971-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.2,% annualized,H8B1020NCBCMG
-1971-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.8,% annualized,H8B1020NCBCMG
+1971-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.9,% annualized,H8B1020NCBCMG
+1971-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.1,% annualized,H8B1020NCBCMG
 1971-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,395247.0,$mn SAAR,BCNSDODNS
 1971-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.4,% annualized,H8B1020NCBCMG
 1971-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.1,% annualized,H8B1020NCBCMG
@@ -419,8 +419,8 @@ date,metric_code,metric,group,value,unit,source_series
 1973-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,18.1,% annualized,H8B1020NCBCMG
 1974-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.9,% annualized,H8B1020NCBCMG
 1974-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,522214.0,$mn SAAR,BCNSDODNS
-1974-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.7,% annualized,H8B1020NCBCMG
-1974-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,19.7,% annualized,H8B1020NCBCMG
+1974-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.5,% annualized,H8B1020NCBCMG
+1974-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,19.9,% annualized,H8B1020NCBCMG
 1974-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,27.4,% annualized,H8B1020NCBCMG
 1974-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,540484.0,$mn SAAR,BCNSDODNS
 1974-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.5,% annualized,H8B1020NCBCMG
@@ -439,8 +439,8 @@ date,metric_code,metric,group,value,unit,source_series
 1975-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-1.3,% annualized,H8B1020NCBCMG
 1975-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-2.3,% annualized,H8B1020NCBCMG
 1975-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,572345.0,$mn SAAR,BCNSDODNS
-1975-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-1.0,% annualized,H8B1020NCBCMG
-1975-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.4,% annualized,H8B1020NCBCMG
+1975-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-1.2,% annualized,H8B1020NCBCMG
+1975-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.6,% annualized,H8B1020NCBCMG
 1975-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-2.7,% annualized,H8B1020NCBCMG
 1975-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,576400.0,$mn SAAR,BCNSDODNS
 1975-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-0.6,% annualized,H8B1020NCBCMG
@@ -459,12 +459,12 @@ date,metric_code,metric,group,value,unit,source_series
 1976-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.3,% annualized,H8B1020NCBCMG
 1976-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.2,% annualized,H8B1020NCBCMG
 1976-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,607147.0,$mn SAAR,BCNSDODNS
-1976-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.0,% annualized,H8B1020NCBCMG
-1976-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.6,% annualized,H8B1020NCBCMG
+1976-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.9,% annualized,H8B1020NCBCMG
+1976-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.7,% annualized,H8B1020NCBCMG
 1976-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.4,% annualized,H8B1020NCBCMG
 1976-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,620242.0,$mn SAAR,BCNSDODNS
-1976-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.6,% annualized,H8B1020NCBCMG
-1976-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,17.3,% annualized,H8B1020NCBCMG
+1976-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.4,% annualized,H8B1020NCBCMG
+1976-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,17.4,% annualized,H8B1020NCBCMG
 1977-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.5,% annualized,H8B1020NCBCMG
 1977-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,637664.0,$mn SAAR,BCNSDODNS
 1977-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.7,% annualized,H8B1020NCBCMG
@@ -523,16 +523,16 @@ date,metric_code,metric,group,value,unit,source_series
 1980-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-3.0,% annualized,H8B1020NCBCMG
 1980-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.7,% annualized,H8B1020NCBCMG
 1980-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,895758.0,$mn SAAR,BCNSDODNS
-1980-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.8,% annualized,H8B1020NCBCMG
-1980-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.5,% annualized,H8B1020NCBCMG
+1980-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.7,% annualized,H8B1020NCBCMG
+1980-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.6,% annualized,H8B1020NCBCMG
 1980-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.5,% annualized,H8B1020NCBCMG
 1980-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,922667.0,$mn SAAR,BCNSDODNS
 1980-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.4,% annualized,H8B1020NCBCMG
 1980-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.1,% annualized,H8B1020NCBCMG
 1981-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.0,% annualized,H8B1020NCBCMG
 1981-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,938293.0,$mn SAAR,BCNSDODNS
-1981-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.3,% annualized,H8B1020NCBCMG
-1981-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.0,% annualized,H8B1020NCBCMG
+1981-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.2,% annualized,H8B1020NCBCMG
+1981-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.1,% annualized,H8B1020NCBCMG
 1981-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.8,% annualized,H8B1020NCBCMG
 1981-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,979539.0,$mn SAAR,BCNSDODNS
 1981-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.6,% annualized,H8B1020NCBCMG
@@ -547,24 +547,24 @@ date,metric_code,metric,group,value,unit,source_series
 1981-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-12.3,% annualized,H8B1020NCBCMG
 1982-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.4,% annualized,H8B1020NCBCMG
 1982-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1070947.0,$mn SAAR,BCNSDODNS
-1982-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.3,% annualized,H8B1020NCBCMG
+1982-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.2,% annualized,H8B1020NCBCMG
 1982-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.5,% annualized,H8B1020NCBCMG
 1982-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.2,% annualized,H8B1020NCBCMG
 1982-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1101141.0,$mn SAAR,BCNSDODNS
-1982-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.0,% annualized,H8B1020NCBCMG
-1982-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.0,% annualized,H8B1020NCBCMG
-1982-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.1,% annualized,H8B1020NCBCMG
+1982-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.1,% annualized,H8B1020NCBCMG
+1982-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.9,% annualized,H8B1020NCBCMG
+1982-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.2,% annualized,H8B1020NCBCMG
 1982-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1127930.0,$mn SAAR,BCNSDODNS
 1982-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.8,% annualized,H8B1020NCBCMG
-1982-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.8,% annualized,H8B1020NCBCMG
-1982-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.2,% annualized,H8B1020NCBCMG
+1982-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.7,% annualized,H8B1020NCBCMG
+1982-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.3,% annualized,H8B1020NCBCMG
 1982-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1133060.0,$mn SAAR,BCNSDODNS
-1982-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-1.8,% annualized,H8B1020NCBCMG
+1982-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-1.9,% annualized,H8B1020NCBCMG
 1982-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.1,% annualized,H8B1020NCBCMG
 1983-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.0,% annualized,H8B1020NCBCMG
 1983-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1164624.0,$mn SAAR,BCNSDODNS
 1983-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.0,% annualized,H8B1020NCBCMG
-1983-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.7,% annualized,H8B1020NCBCMG
+1983-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.8,% annualized,H8B1020NCBCMG
 1983-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.7,% annualized,H8B1020NCBCMG
 1983-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1188301.0,$mn SAAR,BCNSDODNS
 1983-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.2,% annualized,H8B1020NCBCMG
@@ -573,13 +573,13 @@ date,metric_code,metric,group,value,unit,source_series
 1983-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1220561.0,$mn SAAR,BCNSDODNS
 1983-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.9,% annualized,H8B1020NCBCMG
 1983-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.5,% annualized,H8B1020NCBCMG
-1983-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.4,% annualized,H8B1020NCBCMG
+1983-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.5,% annualized,H8B1020NCBCMG
 1983-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1250208.0,$mn SAAR,BCNSDODNS
 1983-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.5,% annualized,H8B1020NCBCMG
 1983-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.4,% annualized,H8B1020NCBCMG
-1984-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.5,% annualized,H8B1020NCBCMG
+1984-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.6,% annualized,H8B1020NCBCMG
 1984-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1298722.0,$mn SAAR,BCNSDODNS
-1984-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,19.2,% annualized,H8B1020NCBCMG
+1984-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,19.1,% annualized,H8B1020NCBCMG
 1984-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.0,% annualized,H8B1020NCBCMG
 1984-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.5,% annualized,H8B1020NCBCMG
 1984-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1356792.0,$mn SAAR,BCNSDODNS
@@ -588,40 +588,40 @@ date,metric_code,metric,group,value,unit,source_series
 1984-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.7,% annualized,H8B1020NCBCMG
 1984-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1404956.0,$mn SAAR,BCNSDODNS
 1984-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.0,% annualized,H8B1020NCBCMG
-1984-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.5,% annualized,H8B1020NCBCMG
+1984-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.4,% annualized,H8B1020NCBCMG
 1984-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.3,% annualized,H8B1020NCBCMG
 1984-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1463098.0,$mn SAAR,BCNSDODNS
-1984-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.0,% annualized,H8B1020NCBCMG
+1984-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.1,% annualized,H8B1020NCBCMG
 1984-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.5,% annualized,H8B1020NCBCMG
 1985-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.6,% annualized,H8B1020NCBCMG
 1985-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.28,%,CORBLACBS
 1985-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1494791.0,$mn SAAR,BCNSDODNS
 1985-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.7,% annualized,H8B1020NCBCMG
-1985-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.5,% annualized,H8B1020NCBCMG
-1985-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-3.2,% annualized,H8B1020NCBCMG
+1985-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.6,% annualized,H8B1020NCBCMG
+1985-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-3.4,% annualized,H8B1020NCBCMG
 1985-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.2,%,CORBLACBS
 1985-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1534690.0,$mn SAAR,BCNSDODNS
 1985-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.2,% annualized,H8B1020NCBCMG
-1985-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.6,% annualized,H8B1020NCBCMG
+1985-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.7,% annualized,H8B1020NCBCMG
 1985-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.3,% annualized,H8B1020NCBCMG
 1985-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.42,%,CORBLACBS
 1985-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1578046.0,$mn SAAR,BCNSDODNS
 1985-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.9,% annualized,H8B1020NCBCMG
 1985-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.4,% annualized,H8B1020NCBCMG
-1985-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.2,% annualized,H8B1020NCBCMG
+1985-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.1,% annualized,H8B1020NCBCMG
 1985-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.45,%,CORBLACBS
 1985-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1645088.0,$mn SAAR,BCNSDODNS
-1985-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.8,% annualized,H8B1020NCBCMG
+1985-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.9,% annualized,H8B1020NCBCMG
 1985-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.9,% annualized,H8B1020NCBCMG
 1986-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.0,% annualized,H8B1020NCBCMG
 1986-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.46,%,CORBLACBS
 1986-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1689872.0,$mn SAAR,BCNSDODNS
 1986-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.8,% annualized,H8B1020NCBCMG
 1986-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.8,% annualized,H8B1020NCBCMG
-1986-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.3,% annualized,H8B1020NCBCMG
+1986-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.2,% annualized,H8B1020NCBCMG
 1986-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.47,%,CORBLACBS
 1986-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1744363.0,$mn SAAR,BCNSDODNS
-1986-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.2,% annualized,H8B1020NCBCMG
+1986-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.3,% annualized,H8B1020NCBCMG
 1986-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.7,% annualized,H8B1020NCBCMG
 1986-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.6,% annualized,H8B1020NCBCMG
 1986-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.56,%,CORBLACBS
@@ -632,37 +632,37 @@ date,metric_code,metric,group,value,unit,source_series
 1986-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.48,%,CORBLACBS
 1986-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1874981.0,$mn SAAR,BCNSDODNS
 1986-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.6,% annualized,H8B1020NCBCMG
-1986-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,23.4,% annualized,H8B1020NCBCMG
+1986-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,23.3,% annualized,H8B1020NCBCMG
 1987-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.4,% annualized,H8B1020NCBCMG
 1987-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.27,%,CORBLACBS
 1987-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1919802.0,$mn SAAR,BCNSDODNS
 1987-01-01,delinquency,Business Loan Delinquency Rate,신용손실,6.75,%,DRBLACBS
-1987-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.4,% annualized,H8B1020NCBCMG
+1987-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.5,% annualized,H8B1020NCBCMG
 1987-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.8,% annualized,H8B1020NCBCMG
 1987-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.4,% annualized,H8B1020NCBCMG
 1987-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.2,%,CORBLACBS
 1987-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,1961382.0,$mn SAAR,BCNSDODNS
 1987-04-01,delinquency,Business Loan Delinquency Rate,신용손실,6.75,%,DRBLACBS
 1987-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.3,% annualized,H8B1020NCBCMG
-1987-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.7,% annualized,H8B1020NCBCMG
+1987-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.8,% annualized,H8B1020NCBCMG
 1987-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.5,% annualized,H8B1020NCBCMG
 1987-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.11,%,CORBLACBS
 1987-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2014688.0,$mn SAAR,BCNSDODNS
 1987-07-01,delinquency,Business Loan Delinquency Rate,신용손실,6.4,%,DRBLACBS
 1987-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.1,% annualized,H8B1020NCBCMG
 1987-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.7,% annualized,H8B1020NCBCMG
-1987-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.3,% annualized,H8B1020NCBCMG
+1987-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.4,% annualized,H8B1020NCBCMG
 1987-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.15,%,CORBLACBS
 1987-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2071514.0,$mn SAAR,BCNSDODNS
 1987-10-01,delinquency,Business Loan Delinquency Rate,신용손실,6.23,%,DRBLACBS
-1987-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.0,% annualized,H8B1020NCBCMG
+1987-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.9,% annualized,H8B1020NCBCMG
 1987-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.7,% annualized,H8B1020NCBCMG
-1988-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.9,% annualized,H8B1020NCBCMG
+1988-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.0,% annualized,H8B1020NCBCMG
 1988-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.18,%,CORBLACBS
 1988-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2121675.0,$mn SAAR,BCNSDODNS
 1988-01-01,delinquency,Business Loan Delinquency Rate,신용손실,5.85,%,DRBLACBS
 1988-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.3,% annualized,H8B1020NCBCMG
-1988-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.2,% annualized,H8B1020NCBCMG
+1988-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.1,% annualized,H8B1020NCBCMG
 1988-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.0,% annualized,H8B1020NCBCMG
 1988-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.35,%,CORBLACBS
 1988-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2177149.0,$mn SAAR,BCNSDODNS
@@ -673,20 +673,20 @@ date,metric_code,metric,group,value,unit,source_series
 1988-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.04,%,CORBLACBS
 1988-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2218830.0,$mn SAAR,BCNSDODNS
 1988-07-01,delinquency,Business Loan Delinquency Rate,신용손실,5.4,%,DRBLACBS
-1988-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.9,% annualized,H8B1020NCBCMG
+1988-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.0,% annualized,H8B1020NCBCMG
 1988-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.4,% annualized,H8B1020NCBCMG
 1988-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.0,% annualized,H8B1020NCBCMG
 1988-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.94,%,CORBLACBS
 1988-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2289762.0,$mn SAAR,BCNSDODNS
 1988-10-01,delinquency,Business Loan Delinquency Rate,신용손실,5.0,%,DRBLACBS
-1988-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.6,% annualized,H8B1020NCBCMG
+1988-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.7,% annualized,H8B1020NCBCMG
 1988-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.5,% annualized,H8B1020NCBCMG
-1989-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.0,% annualized,H8B1020NCBCMG
+1989-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.9,% annualized,H8B1020NCBCMG
 1989-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.92,%,CORBLACBS
 1989-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2344385.0,$mn SAAR,BCNSDODNS
 1989-01-01,delinquency,Business Loan Delinquency Rate,신용손실,5.25,%,DRBLACBS
 1989-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.1,% annualized,H8B1020NCBCMG
-1989-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.4,% annualized,H8B1020NCBCMG
+1989-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.3,% annualized,H8B1020NCBCMG
 1989-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.7,% annualized,H8B1020NCBCMG
 1989-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.89,%,CORBLACBS
 1989-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2403860.0,$mn SAAR,BCNSDODNS
@@ -699,7 +699,7 @@ date,metric_code,metric,group,value,unit,source_series
 1989-07-01,delinquency,Business Loan Delinquency Rate,신용손실,5.2,%,DRBLACBS
 1989-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.5,% annualized,H8B1020NCBCMG
 1989-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.5,% annualized,H8B1020NCBCMG
-1989-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.9,% annualized,H8B1020NCBCMG
+1989-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.0,% annualized,H8B1020NCBCMG
 1989-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.41,%,CORBLACBS
 1989-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2482035.0,$mn SAAR,BCNSDODNS
 1989-10-01,delinquency,Business Loan Delinquency Rate,신용손실,5.15,%,DRBLACBS
@@ -716,8 +716,8 @@ date,metric_code,metric,group,value,unit,source_series
 1990-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2566832.0,$mn SAAR,BCNSDODNS
 1990-04-01,delinquency,Business Loan Delinquency Rate,신용손실,5.35,%,DRBLACBS
 1990-04-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,54.4,%,DRTSCILM
-1990-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.7,% annualized,H8B1020NCBCMG
-1990-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.8,% annualized,H8B1020NCBCMG
+1990-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.8,% annualized,H8B1020NCBCMG
+1990-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.7,% annualized,H8B1020NCBCMG
 1990-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.0,% annualized,H8B1020NCBCMG
 1990-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.28,%,CORBLACBS
 1990-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2593249.0,$mn SAAR,BCNSDODNS
@@ -725,7 +725,7 @@ date,metric_code,metric,group,value,unit,source_series
 1990-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,46.7,%,DRTSCILM
 1990-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.7,% annualized,H8B1020NCBCMG
 1990-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.1,% annualized,H8B1020NCBCMG
-1990-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.3,% annualized,H8B1020NCBCMG
+1990-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.2,% annualized,H8B1020NCBCMG
 1990-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.3,%,CORBLACBS
 1990-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2613894.0,$mn SAAR,BCNSDODNS
 1990-10-01,delinquency,Business Loan Delinquency Rate,신용손실,6.27,%,DRBLACBS
@@ -739,7 +739,7 @@ date,metric_code,metric,group,value,unit,source_series
 1991-01-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,38.6,%,DRTSCILM
 1991-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.1,% annualized,H8B1020NCBCMG
 1991-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.0,% annualized,H8B1020NCBCMG
-1991-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-0.3,% annualized,H8B1020NCBCMG
+1991-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-0.2,% annualized,H8B1020NCBCMG
 1991-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.86,%,CORBLACBS
 1991-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2595735.0,$mn SAAR,BCNSDODNS
 1991-04-01,delinquency,Business Loan Delinquency Rate,신용손실,6.41,%,DRBLACBS
@@ -780,21 +780,21 @@ date,metric_code,metric,group,value,unit,source_series
 1992-07-01,delinquency,Business Loan Delinquency Rate,신용손실,5.25,%,DRBLACBS
 1992-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-3.4,%,DRTSCILM
 1992-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.1,% annualized,H8B1020NCBCMG
-1992-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.4,% annualized,H8B1020NCBCMG
-1992-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.4,% annualized,H8B1020NCBCMG
+1992-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.5,% annualized,H8B1020NCBCMG
+1992-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.3,% annualized,H8B1020NCBCMG
 1992-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.03,%,CORBLACBS
 1992-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2574349.0,$mn SAAR,BCNSDODNS
 1992-10-01,delinquency,Business Loan Delinquency Rate,신용손실,4.76,%,DRBLACBS
 1992-10-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,5.2,%,DRTSCILM
 1992-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.4,% annualized,H8B1020NCBCMG
 1992-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.4,% annualized,H8B1020NCBCMG
-1993-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.3,% annualized,H8B1020NCBCMG
+1993-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.2,% annualized,H8B1020NCBCMG
 1993-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.94,%,CORBLACBS
 1993-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2601186.0,$mn SAAR,BCNSDODNS
 1993-01-01,delinquency,Business Loan Delinquency Rate,신용손실,4.41,%,DRBLACBS
 1993-01-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,3.4,%,DRTSCILM
-1993-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.1,% annualized,H8B1020NCBCMG
-1993-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.7,% annualized,H8B1020NCBCMG
+1993-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.2,% annualized,H8B1020NCBCMG
+1993-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.6,% annualized,H8B1020NCBCMG
 1993-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.9,% annualized,H8B1020NCBCMG
 1993-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.85,%,CORBLACBS
 1993-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2638699.0,$mn SAAR,BCNSDODNS
@@ -822,20 +822,20 @@ date,metric_code,metric,group,value,unit,source_series
 1994-01-01,delinquency,Business Loan Delinquency Rate,신용손실,2.79,%,DRBLACBS
 1994-01-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-18.6,%,DRTSCILM
 1994-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.4,% annualized,H8B1020NCBCMG
-1994-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.3,% annualized,H8B1020NCBCMG
+1994-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.2,% annualized,H8B1020NCBCMG
 1994-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.6,% annualized,H8B1020NCBCMG
 1994-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.31,%,CORBLACBS
 1994-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2830783.0,$mn SAAR,BCNSDODNS
 1994-04-01,delinquency,Business Loan Delinquency Rate,신용손실,2.4,%,DRBLACBS
 1994-04-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-15.5,%,DRTSCILM
-1994-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.2,% annualized,H8B1020NCBCMG
+1994-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.1,% annualized,H8B1020NCBCMG
 1994-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.3,% annualized,H8B1020NCBCMG
 1994-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.8,% annualized,H8B1020NCBCMG
 1994-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.19,%,CORBLACBS
 1994-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2879971.0,$mn SAAR,BCNSDODNS
 1994-07-01,delinquency,Business Loan Delinquency Rate,신용손실,2.22,%,DRBLACBS
 1994-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-10.3,%,DRTSCILM
-1994-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.6,% annualized,H8B1020NCBCMG
+1994-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.7,% annualized,H8B1020NCBCMG
 1994-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.1,% annualized,H8B1020NCBCMG
 1994-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.5,% annualized,H8B1020NCBCMG
 1994-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.24,%,CORBLACBS
@@ -843,7 +843,7 @@ date,metric_code,metric,group,value,unit,source_series
 1994-10-01,delinquency,Business Loan Delinquency Rate,신용손실,2.18,%,DRBLACBS
 1994-10-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-22.4,%,DRTSCILM
 1994-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.7,% annualized,H8B1020NCBCMG
-1994-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.9,% annualized,H8B1020NCBCMG
+1994-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.0,% annualized,H8B1020NCBCMG
 1995-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.3,% annualized,H8B1020NCBCMG
 1995-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.17,%,CORBLACBS
 1995-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,2988770.0,$mn SAAR,BCNSDODNS
@@ -884,7 +884,7 @@ date,metric_code,metric,group,value,unit,source_series
 1996-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,3212314.0,$mn SAAR,BCNSDODNS
 1996-04-01,delinquency,Business Loan Delinquency Rate,신용손실,2.06,%,DRBLACBS
 1996-04-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-1.8,%,DRTSCILM
-1996-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.3,% annualized,H8B1020NCBCMG
+1996-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.4,% annualized,H8B1020NCBCMG
 1996-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.1,% annualized,H8B1020NCBCMG
 1996-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.2,% annualized,H8B1020NCBCMG
 1996-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.23,%,CORBLACBS
@@ -893,14 +893,14 @@ date,metric_code,metric,group,value,unit,source_series
 1996-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-7.4,%,DRTSCILM
 1996-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.9,% annualized,H8B1020NCBCMG
 1996-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.9,% annualized,H8B1020NCBCMG
-1996-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.2,% annualized,H8B1020NCBCMG
+1996-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.1,% annualized,H8B1020NCBCMG
 1996-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.2,%,CORBLACBS
 1996-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,3283199.0,$mn SAAR,BCNSDODNS
 1996-10-01,delinquency,Business Loan Delinquency Rate,신용손실,1.95,%,DRBLACBS
 1996-10-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-8.6,%,DRTSCILM
 1996-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.6,% annualized,H8B1020NCBCMG
 1996-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.9,% annualized,H8B1020NCBCMG
-1997-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.3,% annualized,H8B1020NCBCMG
+1997-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,10.2,% annualized,H8B1020NCBCMG
 1997-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.21,%,CORBLACBS
 1997-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,3343576.0,$mn SAAR,BCNSDODNS
 1997-01-01,delinquency,Business Loan Delinquency Rate,신용손실,1.9,%,DRBLACBS
@@ -921,7 +921,7 @@ date,metric_code,metric,group,value,unit,source_series
 1997-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-5.8,%,DRTSCILM
 1997-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.7,% annualized,H8B1020NCBCMG
 1997-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.7,% annualized,H8B1020NCBCMG
-1997-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.5,% annualized,H8B1020NCBCMG
+1997-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.6,% annualized,H8B1020NCBCMG
 1997-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.27,%,CORBLACBS
 1997-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,3586474.0,$mn SAAR,BCNSDODNS
 1997-10-01,delinquency,Business Loan Delinquency Rate,신용손실,1.7,%,DRBLACBS
@@ -975,7 +975,7 @@ date,metric_code,metric,group,value,unit,source_series
 1999-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,4307826.0,$mn SAAR,BCNSDODNS
 1999-07-01,delinquency,Business Loan Delinquency Rate,신용손실,2.06,%,DRBLACBS
 1999-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,5.4,%,DRTSCILM
-1999-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.2,% annualized,H8B1020NCBCMG
+1999-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.1,% annualized,H8B1020NCBCMG
 1999-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.9,% annualized,H8B1020NCBCMG
 1999-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.3,% annualized,H8B1020NCBCMG
 1999-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.57,%,CORBLACBS
@@ -1018,7 +1018,7 @@ date,metric_code,metric,group,value,unit,source_series
 2001-01-01,delinquency,Business Loan Delinquency Rate,신용손실,2.65,%,DRBLACBS
 2001-01-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,59.6,%,DRTSCILM
 2001-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.5,% annualized,H8B1020NCBCMG
-2001-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.4,% annualized,H8B1020NCBCMG
+2001-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.5,% annualized,H8B1020NCBCMG
 2001-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,2.9,% annualized,H8B1020NCBCMG
 2001-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.24,%,CORBLACBS
 2001-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,4628481.0,$mn SAAR,BCNSDODNS
@@ -1033,13 +1033,13 @@ date,metric_code,metric,group,value,unit,source_series
 2001-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,40.4,%,DRTSCILM
 2001-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-4.8,% annualized,H8B1020NCBCMG
 2001-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,18.6,% annualized,H8B1020NCBCMG
-2001-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-16.8,% annualized,H8B1020NCBCMG
+2001-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-16.9,% annualized,H8B1020NCBCMG
 2001-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.78,%,CORBLACBS
 2001-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,4678144.0,$mn SAAR,BCNSDODNS
 2001-10-01,delinquency,Business Loan Delinquency Rate,신용손실,3.48,%,DRBLACBS
 2001-10-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,50.9,%,DRTSCILM
 2001-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.0,% annualized,H8B1020NCBCMG
-2001-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.3,% annualized,H8B1020NCBCMG
+2001-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.2,% annualized,H8B1020NCBCMG
 2002-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-7.0,% annualized,H8B1020NCBCMG
 2002-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.74,%,CORBLACBS
 2002-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,4697132.0,$mn SAAR,BCNSDODNS
@@ -1088,7 +1088,7 @@ date,metric_code,metric,group,value,unit,source_series
 2003-07-01,delinquency,Business Loan Delinquency Rate,신용손실,3.27,%,DRBLACBS
 2003-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,3.4,%,DRTSCILM
 2003-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.3,% annualized,H8B1020NCBCMG
-2003-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.2,% annualized,H8B1020NCBCMG
+2003-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,0.3,% annualized,H8B1020NCBCMG
 2003-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-15.7,% annualized,H8B1020NCBCMG
 2003-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.83,%,CORBLACBS
 2003-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,4729169.0,$mn SAAR,BCNSDODNS
@@ -1136,8 +1136,8 @@ date,metric_code,metric,group,value,unit,source_series
 2005-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,5114070.0,$mn SAAR,BCNSDODNS
 2005-04-01,delinquency,Business Loan Delinquency Rate,신용손실,1.5,%,DRBLACBS
 2005-04-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-24.1,%,DRTSCILM
-2005-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.9,% annualized,H8B1020NCBCMG
-2005-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.7,% annualized,H8B1020NCBCMG
+2005-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.0,% annualized,H8B1020NCBCMG
+2005-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.6,% annualized,H8B1020NCBCMG
 2005-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,16.5,% annualized,H8B1020NCBCMG
 2005-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.21,%,CORBLACBS
 2005-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,5160425.0,$mn SAAR,BCNSDODNS
@@ -1166,7 +1166,7 @@ date,metric_code,metric,group,value,unit,source_series
 2006-04-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-12.3,%,DRTSCILM
 2006-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.6,% annualized,H8B1020NCBCMG
 2006-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,13.5,% annualized,H8B1020NCBCMG
-2006-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.0,% annualized,H8B1020NCBCMG
+2006-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.1,% annualized,H8B1020NCBCMG
 2006-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.3,%,CORBLACBS
 2006-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,5522432.0,$mn SAAR,BCNSDODNS
 2006-07-01,delinquency,Business Loan Delinquency Rate,신용손실,1.26,%,DRBLACBS
@@ -1186,7 +1186,7 @@ date,metric_code,metric,group,value,unit,source_series
 2007-01-01,delinquency,Business Loan Delinquency Rate,신용손실,1.19,%,DRBLACBS
 2007-01-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,0.0,%,DRTSCILM
 2007-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.3,% annualized,H8B1020NCBCMG
-2007-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.8,% annualized,H8B1020NCBCMG
+2007-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.9,% annualized,H8B1020NCBCMG
 2007-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,12.6,% annualized,H8B1020NCBCMG
 2007-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.42,%,CORBLACBS
 2007-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,5981323.0,$mn SAAR,BCNSDODNS
@@ -1270,7 +1270,7 @@ date,metric_code,metric,group,value,unit,source_series
 2010-01-01,delinquency,Business Loan Delinquency Rate,신용손실,3.92,%,DRBLACBS
 2010-01-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-5.5,%,DRTSCILM
 2010-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-11.8,% annualized,H8B1020NCBCMG
-2010-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-8.9,% annualized,H8B1020NCBCMG
+2010-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-9.0,% annualized,H8B1020NCBCMG
 2010-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-9.2,% annualized,H8B1020NCBCMG
 2010-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,1.85,%,CORBLACBS
 2010-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,6152016.0,$mn SAAR,BCNSDODNS
@@ -1334,7 +1334,7 @@ date,metric_code,metric,group,value,unit,source_series
 2012-04-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-6.9,%,DRTSCILM
 2012-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.3,% annualized,H8B1020NCBCMG
 2012-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.1,% annualized,H8B1020NCBCMG
-2012-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.4,% annualized,H8B1020NCBCMG
+2012-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.5,% annualized,H8B1020NCBCMG
 2012-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.48,%,CORBLACBS
 2012-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,6724156.0,$mn SAAR,BCNSDODNS
 2012-07-01,delinquency,Business Loan Delinquency Rate,신용손실,1.25,%,DRBLACBS
@@ -1369,7 +1369,7 @@ date,metric_code,metric,group,value,unit,source_series
 2013-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-18.1,%,DRTSCILM
 2013-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,-0.3,% annualized,H8B1020NCBCMG
 2013-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.7,% annualized,H8B1020NCBCMG
-2013-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.2,% annualized,H8B1020NCBCMG
+2013-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.3,% annualized,H8B1020NCBCMG
 2013-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.25,%,CORBLACBS
 2013-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,7461066.0,$mn SAAR,BCNSDODNS
 2013-10-01,delinquency,Business Loan Delinquency Rate,신용손실,0.89,%,DRBLACBS
@@ -1453,7 +1453,7 @@ date,metric_code,metric,group,value,unit,source_series
 2016-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,8.5,%,DRTSCILM
 2016-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.5,% annualized,H8B1020NCBCMG
 2016-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.3,% annualized,H8B1020NCBCMG
-2016-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.3,% annualized,H8B1020NCBCMG
+2016-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.4,% annualized,H8B1020NCBCMG
 2016-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.41,%,CORBLACBS
 2016-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,8823206.0,$mn SAAR,BCNSDODNS
 2016-10-01,delinquency,Business Loan Delinquency Rate,신용손실,1.58,%,DRBLACBS
@@ -1481,7 +1481,7 @@ date,metric_code,metric,group,value,unit,source_series
 2017-07-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-3.9,%,DRTSCILM
 2017-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.3,% annualized,H8B1020NCBCMG
 2017-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,5.3,% annualized,H8B1020NCBCMG
-2017-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.6,% annualized,H8B1020NCBCMG
+2017-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.5,% annualized,H8B1020NCBCMG
 2017-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.36,%,CORBLACBS
 2017-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,9359674.0,$mn SAAR,BCNSDODNS
 2017-10-01,delinquency,Business Loan Delinquency Rate,신용손실,1.18,%,DRBLACBS
@@ -1495,12 +1495,12 @@ date,metric_code,metric,group,value,unit,source_series
 2018-01-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-10.0,%,DRTSCILM
 2018-02-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.0,% annualized,H8B1020NCBCMG
 2018-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.1,% annualized,H8B1020NCBCMG
-2018-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.1,% annualized,H8B1020NCBCMG
+2018-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.2,% annualized,H8B1020NCBCMG
 2018-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.27,%,CORBLACBS
 2018-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,9807170.0,$mn SAAR,BCNSDODNS
 2018-04-01,delinquency,Business Loan Delinquency Rate,신용손실,1.08,%,DRBLACBS
 2018-04-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-11.3,%,DRTSCILM
-2018-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.5,% annualized,H8B1020NCBCMG
+2018-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.4,% annualized,H8B1020NCBCMG
 2018-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.2,% annualized,H8B1020NCBCMG
 2018-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.7,% annualized,H8B1020NCBCMG
 2018-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.26,%,CORBLACBS
@@ -1613,7 +1613,7 @@ date,metric_code,metric,group,value,unit,source_series
 2022-04-01,delinquency,Business Loan Delinquency Rate,신용손실,1.03,%,DRBLACBS
 2022-04-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,-1.5,%,DRTSCILM
 2022-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,14.8,% annualized,H8B1020NCBCMG
-2022-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.6,% annualized,H8B1020NCBCMG
+2022-06-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,15.7,% annualized,H8B1020NCBCMG
 2022-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,11.8,% annualized,H8B1020NCBCMG
 2022-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.16,%,CORBLACBS
 2022-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,13108226.0,$mn SAAR,BCNSDODNS
@@ -1656,15 +1656,6 @@ date,metric_code,metric,group,value,unit,source_series
 2023-10-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,33.9,%,DRTSCILM
 2023-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.0,% annualized,H8B1020NCBCMG
 2023-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.3,% annualized,H8B1020NCBCMG
-2023-12-12,hy_oas,US High Yield OAS,신용가격,3.76,%p,BAMLH0A0HYM2
-2023-12-13,hy_oas,US High Yield OAS,신용가격,3.79,%p,BAMLH0A0HYM2
-2023-12-14,hy_oas,US High Yield OAS,신용가격,3.47,%p,BAMLH0A0HYM2
-2023-12-15,hy_oas,US High Yield OAS,신용가격,3.51,%p,BAMLH0A0HYM2
-2023-12-18,hy_oas,US High Yield OAS,신용가격,3.51,%p,BAMLH0A0HYM2
-2023-12-19,hy_oas,US High Yield OAS,신용가격,3.46,%p,BAMLH0A0HYM2
-2023-12-20,hy_oas,US High Yield OAS,신용가격,3.43,%p,BAMLH0A0HYM2
-2023-12-21,hy_oas,US High Yield OAS,신용가격,3.41,%p,BAMLH0A0HYM2
-2023-12-22,hy_oas,US High Yield OAS,신용가격,3.39,%p,BAMLH0A0HYM2
 2023-12-26,hy_oas,US High Yield OAS,신용가격,3.37,%p,BAMLH0A0HYM2
 2023-12-27,hy_oas,US High Yield OAS,신용가격,3.34,%p,BAMLH0A0HYM2
 2023-12-28,hy_oas,US High Yield OAS,신용가격,3.32,%p,BAMLH0A0HYM2
@@ -2103,7 +2094,7 @@ date,metric_code,metric,group,value,unit,source_series
 2025-06-26,hy_oas,US High Yield OAS,신용가격,3.04,%p,BAMLH0A0HYM2
 2025-06-27,hy_oas,US High Yield OAS,신용가격,3.02,%p,BAMLH0A0HYM2
 2025-06-30,hy_oas,US High Yield OAS,신용가격,2.96,%p,BAMLH0A0HYM2
-2025-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.5,% annualized,H8B1020NCBCMG
+2025-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.4,% annualized,H8B1020NCBCMG
 2025-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.57,%,CORBLACBS
 2025-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,14543702.0,$mn SAAR,BCNSDODNS
 2025-07-01,delinquency,Business Loan Delinquency Rate,신용손실,1.33,%,DRBLACBS
@@ -2177,7 +2168,7 @@ date,metric_code,metric,group,value,unit,source_series
 2025-09-26,hy_oas,US High Yield OAS,신용가격,2.75,%p,BAMLH0A0HYM2
 2025-09-29,hy_oas,US High Yield OAS,신용가격,2.74,%p,BAMLH0A0HYM2
 2025-09-30,hy_oas,US High Yield OAS,신용가격,2.8,%p,BAMLH0A0HYM2
-2025-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.4,% annualized,H8B1020NCBCMG
+2025-10-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.3,% annualized,H8B1020NCBCMG
 2025-10-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.56,%,CORBLACBS
 2025-10-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,14671268.0,$mn SAAR,BCNSDODNS
 2025-10-01,delinquency,Business Loan Delinquency Rate,신용손실,1.34,%,DRBLACBS
@@ -2227,7 +2218,7 @@ date,metric_code,metric,group,value,unit,source_series
 2025-11-27,hy_oas,US High Yield OAS,신용가격,3.0,%p,BAMLH0A0HYM2
 2025-11-28,hy_oas,US High Yield OAS,신용가격,2.95,%p,BAMLH0A0HYM2
 2025-11-30,hy_oas,US High Yield OAS,신용가격,2.92,%p,BAMLH0A0HYM2
-2025-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.4,% annualized,H8B1020NCBCMG
+2025-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.5,% annualized,H8B1020NCBCMG
 2025-12-01,hy_oas,US High Yield OAS,신용가격,2.94,%p,BAMLH0A0HYM2
 2025-12-02,hy_oas,US High Yield OAS,신용가격,2.92,%p,BAMLH0A0HYM2
 2025-12-03,hy_oas,US High Yield OAS,신용가격,2.89,%p,BAMLH0A0HYM2
@@ -2299,7 +2290,7 @@ date,metric_code,metric,group,value,unit,source_series
 2026-02-26,hy_oas,US High Yield OAS,신용가격,2.98,%p,BAMLH0A0HYM2
 2026-02-27,hy_oas,US High Yield OAS,신용가격,3.1,%p,BAMLH0A0HYM2
 2026-02-28,hy_oas,US High Yield OAS,신용가격,3.12,%p,BAMLH0A0HYM2
-2026-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,7.7,% annualized,H8B1020NCBCMG
+2026-03-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.0,% annualized,H8B1020NCBCMG
 2026-03-02,hy_oas,US High Yield OAS,신용가격,3.03,%p,BAMLH0A0HYM2
 2026-03-03,hy_oas,US High Yield OAS,신용가격,3.08,%p,BAMLH0A0HYM2
 2026-03-04,hy_oas,US High Yield OAS,신용가격,2.97,%p,BAMLH0A0HYM2
@@ -2322,7 +2313,7 @@ date,metric_code,metric,group,value,unit,source_series
 2026-03-27,hy_oas,US High Yield OAS,신용가격,3.42,%p,BAMLH0A0HYM2
 2026-03-30,hy_oas,US High Yield OAS,신용가격,3.46,%p,BAMLH0A0HYM2
 2026-03-31,hy_oas,US High Yield OAS,신용가격,3.28,%p,BAMLH0A0HYM2
-2026-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.4,% annualized,H8B1020NCBCMG
+2026-04-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.9,% annualized,H8B1020NCBCMG
 2026-04-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.58,%,CORBLACBS
 2026-04-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,15269200.0,$mn SAAR,BCNSDODNS
 2026-04-01,delinquency,Business Loan Delinquency Rate,신용손실,1.28,%,DRBLACBS
@@ -2349,7 +2340,7 @@ date,metric_code,metric,group,value,unit,source_series
 2026-04-28,hy_oas,US High Yield OAS,신용가격,2.85,%p,BAMLH0A0HYM2
 2026-04-29,hy_oas,US High Yield OAS,신용가격,2.82,%p,BAMLH0A0HYM2
 2026-04-30,hy_oas,US High Yield OAS,신용가격,2.83,%p,BAMLH0A0HYM2
-2026-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.5,% annualized,H8B1020NCBCMG
+2026-05-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.6,% annualized,H8B1020NCBCMG
 2026-05-01,hy_oas,US High Yield OAS,신용가격,2.77,%p,BAMLH0A0HYM2
 2026-05-04,hy_oas,US High Yield OAS,신용가격,2.78,%p,BAMLH0A0HYM2
 2026-05-05,hy_oas,US High Yield OAS,신용가격,2.77,%p,BAMLH0A0HYM2
@@ -2395,7 +2386,7 @@ date,metric_code,metric,group,value,unit,source_series
 2026-06-26,hy_oas,US High Yield OAS,신용가격,2.83,%p,BAMLH0A0HYM2
 2026-06-29,hy_oas,US High Yield OAS,신용가격,2.8,%p,BAMLH0A0HYM2
 2026-06-30,hy_oas,US High Yield OAS,신용가격,2.75,%p,BAMLH0A0HYM2
-2026-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.8,% annualized,H8B1020NCBCMG
+2026-07-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,4.0,% annualized,H8B1020NCBCMG
 2026-07-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.55,%,CORBLACBS
 2026-07-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,15517633.0,$mn SAAR,BCNSDODNS
 2026-07-01,delinquency,Business Loan Delinquency Rate,신용손실,1.27,%,DRBLACBS
@@ -2423,7 +2414,7 @@ date,metric_code,metric,group,value,unit,source_series
 2026-07-29,hy_oas,US High Yield OAS,신용가격,2.87,%p,BAMLH0A0HYM2
 2026-07-30,hy_oas,US High Yield OAS,신용가격,2.84,%p,BAMLH0A0HYM2
 2026-07-31,hy_oas,US High Yield OAS,신용가격,2.85,%p,BAMLH0A0HYM2
-2026-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.4,% annualized,H8B1020NCBCMG
+2026-08-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,9.8,% annualized,H8B1020NCBCMG
 2026-08-03,hy_oas,US High Yield OAS,신용가격,2.78,%p,BAMLH0A0HYM2
 2026-08-04,hy_oas,US High Yield OAS,신용가격,2.73,%p,BAMLH0A0HYM2
 2026-08-05,hy_oas,US High Yield OAS,신용가격,2.75,%p,BAMLH0A0HYM2
@@ -2445,7 +2436,7 @@ date,metric_code,metric,group,value,unit,source_series
 2026-08-27,hy_oas,US High Yield OAS,신용가격,2.63,%p,BAMLH0A0HYM2
 2026-08-28,hy_oas,US High Yield OAS,신용가격,2.6,%p,BAMLH0A0HYM2
 2026-08-31,hy_oas,US High Yield OAS,신용가격,2.63,%p,BAMLH0A0HYM2
-2026-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.2,% annualized,H8B1020NCBCMG
+2026-09-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,8.5,% annualized,H8B1020NCBCMG
 2026-09-01,hy_oas,US High Yield OAS,신용가격,2.65,%p,BAMLH0A0HYM2
 2026-09-02,hy_oas,US High Yield OAS,신용가격,2.66,%p,BAMLH0A0HYM2
 2026-09-03,hy_oas,US High Yield OAS,신용가격,2.65,%p,BAMLH0A0HYM2
@@ -2492,7 +2483,7 @@ date,metric_code,metric,group,value,unit,source_series
 2026-10-28,hy_oas,US High Yield OAS,신용가격,3.14,%p,BAMLH0A0HYM2
 2026-10-29,hy_oas,US High Yield OAS,신용가격,3.26,%p,BAMLH0A0HYM2
 2026-10-30,hy_oas,US High Yield OAS,신용가격,3.44,%p,BAMLH0A0HYM2
-2026-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.7,% annualized,H8B1020NCBCMG
+2026-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.6,% annualized,H8B1020NCBCMG
 2026-11-02,hy_oas,US High Yield OAS,신용가격,3.43,%p,BAMLH0A0HYM2
 2026-11-03,hy_oas,US High Yield OAS,신용가격,3.4,%p,BAMLH0A0HYM2
 2026-11-04,hy_oas,US High Yield OAS,신용가격,3.32,%p,BAMLH0A0HYM2
@@ -2522,3 +2513,12 @@ date,metric_code,metric,group,value,unit,source_series
 2026-12-08,hy_oas,US High Yield OAS,신용가격,3.6,%p,BAMLH0A0HYM2
 2026-12-09,hy_oas,US High Yield OAS,신용가격,3.65,%p,BAMLH0A0HYM2
 2026-12-10,hy_oas,US High Yield OAS,신용가격,3.76,%p,BAMLH0A0HYM2
+2026-12-11,hy_oas,US High Yield OAS,신용가격,3.8,%p,BAMLH0A0HYM2
+2026-12-14,hy_oas,US High Yield OAS,신용가격,3.85,%p,BAMLH0A0HYM2
+2026-12-15,hy_oas,US High Yield OAS,신용가격,3.91,%p,BAMLH0A0HYM2
+2026-12-16,hy_oas,US High Yield OAS,신용가격,3.89,%p,BAMLH0A0HYM2
+2026-12-17,hy_oas,US High Yield OAS,신용가격,3.71,%p,BAMLH0A0HYM2
+2026-12-18,hy_oas,US High Yield OAS,신용가격,3.65,%p,BAMLH0A0HYM2
+2026-12-21,hy_oas,US High Yield OAS,신용가격,3.57,%p,BAMLH0A0HYM2
+2026-12-22,hy_oas,US High Yield OAS,신용가격,3.58,%p,BAMLH0A0HYM2
+2026-12-23,hy_oas,US High Yield OAS,신용가격,3.55,%p,BAMLH0A0HYM2

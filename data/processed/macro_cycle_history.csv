@@ -639,8 +639,8 @@ date,area_code,cli,long_rate,short_rate,curve_spread,pmi,pmi_source,area
 2026-07-01,JPN,100.2622,2.79,1.45845,1.33155,54.5,Trading Economics public headline table; underlying survey provider varies,일본
 2026-08-01,JPN,100.2504,2.94,1.55991,1.38009,54.9,Trading Economics public headline table; underlying survey provider varies,일본
 2026-09-01,JPN,100.2116,3.05,1.68127,1.3687299999999998,54.1,Trading Economics public headline table; underlying survey provider varies,일본
-2026-10-01,JPN,100.159,2.755,1.75,1.005,53.3,Trading Economics public headline table; underlying survey provider varies,일본
-2026-11-01,JPN,100.1014,2.64,1.85,0.79,,,일본
+2026-10-01,JPN,100.159,2.755,1.7512,1.0037999999999998,53.3,Trading Economics public headline table; underlying survey provider varies,일본
+2026-11-01,JPN,100.1014,2.64,1.8529,0.7871000000000001,,,일본
 2018-01-01,KOR,100.5018,2.626,1.66,0.966,,,한국
 2018-02-01,KOR,100.3749,2.77,1.65,1.12,,,한국
 2018-03-01,KOR,100.2683,2.708,1.65,1.0580000000000003,,,한국
@@ -1354,4 +1354,4 @@ date,area_code,cli,long_rate,short_rate,curve_spread,pmi,pmi_source,area
 2026-09-01,USA,,,,0.41,57.0,Trading Economics public headline table; underlying survey provider varies,미국
 2026-10-01,USA,,,,0.38,56.0,Trading Economics public headline table; underlying survey provider varies,미국
 2026-11-01,USA,,,,0.19,,,미국
-2026-12-01,USA,,,,0.14,,,미국
+2026-12-01,USA,,,,0.19,,,미국
