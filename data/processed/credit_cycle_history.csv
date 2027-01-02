@@ -1656,11 +1656,6 @@ date,metric_code,metric,group,value,unit,source_series
 2023-10-01,sloos_tightening,SLOOS C&I 대출기준 강화 비율,신용 공급의지,33.9,%,DRTSCILM
 2023-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.0,% annualized,H8B1020NCBCMG
 2023-12-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,1.3,% annualized,H8B1020NCBCMG
-2023-12-26,hy_oas,US High Yield OAS,신용가격,3.37,%p,BAMLH0A0HYM2
-2023-12-27,hy_oas,US High Yield OAS,신용가격,3.34,%p,BAMLH0A0HYM2
-2023-12-28,hy_oas,US High Yield OAS,신용가격,3.32,%p,BAMLH0A0HYM2
-2023-12-29,hy_oas,US High Yield OAS,신용가격,3.34,%p,BAMLH0A0HYM2
-2023-12-31,hy_oas,US High Yield OAS,신용가격,3.39,%p,BAMLH0A0HYM2
 2024-01-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,3.5,% annualized,H8B1020NCBCMG
 2024-01-01,chargeoff,Business Loan Charge-off Rate,신용손실,0.44,%,CORBLACBS
 2024-01-01,corp_debt_level,비금융기업 Debt Securities + Loans,Broad credit,13689233.0,$mn SAAR,BCNSDODNS
@@ -2483,7 +2478,7 @@ date,metric_code,metric,group,value,unit,source_series
 2026-10-28,hy_oas,US High Yield OAS,신용가격,3.14,%p,BAMLH0A0HYM2
 2026-10-29,hy_oas,US High Yield OAS,신용가격,3.26,%p,BAMLH0A0HYM2
 2026-10-30,hy_oas,US High Yield OAS,신용가격,3.44,%p,BAMLH0A0HYM2
-2026-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.6,% annualized,H8B1020NCBCMG
+2026-11-01,bank_loan_growth,은행 Loans & Leases 증가율,신용량,6.7,% annualized,H8B1020NCBCMG
 2026-11-02,hy_oas,US High Yield OAS,신용가격,3.43,%p,BAMLH0A0HYM2
 2026-11-03,hy_oas,US High Yield OAS,신용가격,3.4,%p,BAMLH0A0HYM2
 2026-11-04,hy_oas,US High Yield OAS,신용가격,3.32,%p,BAMLH0A0HYM2
@@ -2522,3 +2517,7 @@ date,metric_code,metric,group,value,unit,source_series
 2026-12-21,hy_oas,US High Yield OAS,신용가격,3.57,%p,BAMLH0A0HYM2
 2026-12-22,hy_oas,US High Yield OAS,신용가격,3.58,%p,BAMLH0A0HYM2
 2026-12-23,hy_oas,US High Yield OAS,신용가격,3.55,%p,BAMLH0A0HYM2
+2026-12-24,hy_oas,US High Yield OAS,신용가격,3.53,%p,BAMLH0A0HYM2
+2026-12-28,hy_oas,US High Yield OAS,신용가격,3.52,%p,BAMLH0A0HYM2
+2026-12-29,hy_oas,US High Yield OAS,신용가격,3.51,%p,BAMLH0A0HYM2
+2026-12-30,hy_oas,US High Yield OAS,신용가격,3.56,%p,BAMLH0A0HYM2
